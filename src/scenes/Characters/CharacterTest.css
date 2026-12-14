@@ -1,0 +1,65 @@
+
+.character-test {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #111c1b;
+}
+
+.character-test canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.character-heading {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #f1e8d6;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.character-heading h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(20px, 3vw, 30px);
+  letter-spacing: 6px;
+  margin-bottom: 8px;
+}
+
+.character-heading p {
+  font-family: Georgia, serif;
+  font-size: 14px;
+  color: #c5cbbd;
+  letter-spacing: 2px;
+}
+
+.character-label {
+  position: absolute;
+  top: 145px;
+  color: #e6d4ad;
+  font-family: Georgia, serif;
+  letter-spacing: 3px;
+  font-size: 12px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.girl-label {
+  left: 22%;
+}
+
+.tiger-label {
+  right: 22%;
+}
+
+.character-loading {
+  color: white;
+  font-family: Georgia, serif;
+  white-space: nowrap;
+  font-size: 18px;
+}

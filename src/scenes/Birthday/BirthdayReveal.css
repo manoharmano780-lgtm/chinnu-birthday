@@ -1,0 +1,292 @@
+
+.birthday-reveal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 35px 18px;
+  color: #eee7f6;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(112, 76, 151, 0.3),
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 5% 100%,
+      rgba(105, 72, 145, 0.15),
+      transparent 45%
+    ),
+    linear-gradient(145deg, #100b20, #1b122c 55%, #100b20);
+  font-family: Georgia, "Times New Roman", serif;
+  animation: revealScreenIn 1.4s ease both;
+}
+
+.reveal-content {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: 30px 28px 42px;
+  border: 1px solid rgba(218, 184, 245, 0.22);
+  border-radius: 24px;
+  background: rgba(23, 17, 38, 0.96);
+  box-shadow:
+    0 25px 90px rgba(0, 0, 0, 0.4),
+    0 0 45px rgba(155, 111, 207, 0.08);
+  animation: revealCardIn 1.2s ease both;
+}
+
+.reveal-eyebrow {
+  margin: 0 0 22px;
+  color: #e8c995;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.reveal-main-title {
+  margin: 0 auto 28px;
+  max-width: 950px;
+  color: #f4eafa;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: clamp(26px, 4vw, 36px);
+  line-height: 1.4;
+  font-weight: 700;
+  text-shadow: 0 0 20px rgba(200, 164, 238, 0.13);
+}
+
+.reveal-divider {
+  width: 100%;
+  height: 1px;
+  margin: 30px 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #9276ad,
+    rgba(232, 201, 149, 0.65),
+    #9276ad,
+    transparent
+  );
+}
+
+.reveal-greeting {
+  margin: 35px 0 25px;
+  color: #dcb9f4;
+  text-align: center;
+  font-size: 26px;
+  font-style: italic;
+}
+
+.reveal-content > p {
+  margin: 20px 0;
+  color: #e9e2f0;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.today-highlight {
+  color: #f0d19d;
+  letter-spacing: 0.5px;
+}
+
+.reveal-list-heading {
+  margin: 25px 0 22px;
+  color: #e9c995;
+  font-family: Arial, sans-serif;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.quality-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+  margin: 20px 0 28px;
+}
+
+.quality-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 42px;
+  color: #f0eaf7;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  animation: qualityAppear 0.5s ease both;
+}
+
+.quality-number {
+  display: grid;
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  place-items: center;
+  border: 1px solid rgba(232, 201, 149, 0.3);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #72558b, #403052);
+  color: #f8e5bd;
+  font-size: 14px;
+  font-weight: bold;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+.quality-name {
+  color: #f0eaf7;
+}
+
+.reveal-guess {
+  margin: 35px 0 18px;
+  color: #e9c995;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 28px;
+}
+
+.reveal-you-did-it {
+  margin: 20px 0 25px;
+  color: #fff7ff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: clamp(28px, 4vw, 36px);
+  text-shadow: 0 0 22px rgba(197, 151, 255, 0.25);
+}
+
+.reveal-next-chapter {
+  margin: 38px 0 20px;
+  color: #dcb9f4;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 28px;
+  font-style: italic;
+}
+
+.reveal-welcome {
+  margin: 22px 0 28px;
+  color: #fff7ff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: clamp(28px, 4vw, 36px);
+  text-shadow: 0 0 20px rgba(197, 151, 255, 0.18);
+}
+
+.reveal-content > .personal-message {
+  margin-top: 28px;
+  color: #eee3f5;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.reveal-final {
+  margin-top: 38px;
+  padding: 24px 12px;
+  border: 1px solid rgba(229, 194, 139, 0.38);
+  border-radius: 15px;
+  background: linear-gradient(
+    100deg,
+    rgba(111, 75, 143, 0.22),
+    rgba(218, 185, 132, 0.14),
+    rgba(111, 75, 143, 0.22)
+  );
+  color: #f1d5a5;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: clamp(21px, 3vw, 29px);
+  font-weight: bold;
+  letter-spacing: 1px;
+  line-height: 1.5;
+  text-shadow: 0 0 18px rgba(231, 190, 130, 0.25);
+}
+
+.reveal-bottom-stars {
+  margin-top: 30px;
+  color: #e8c995;
+  text-align: center;
+  font-size: 25px;
+  letter-spacing: 12px;
+}
+
+@keyframes revealScreenIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes revealCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes qualityAppear {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .birthday-reveal {
+    padding: 15px 10px;
+  }
+
+  .reveal-content {
+    padding: 26px 17px 35px;
+    border-radius: 17px;
+  }
+
+  .reveal-eyebrow {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  .reveal-content > p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .reveal-list-heading {
+    font-size: 17px;
+  }
+
+  .quality-list {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .quality-item {
+    font-size: 15px;
+  }
+
+  .quality-number {
+    flex-basis: 35px;
+    width: 35px;
+    height: 35px;
+  }
+
+  .reveal-content > .personal-message {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .birthday-reveal,
+  .reveal-content,
+  .quality-item {
+    animation: none;
+  }
+}

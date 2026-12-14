@@ -1,0 +1,49 @@
+
+.tree-test {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background: #a9c0b2;
+}
+
+.tree-test canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.tree-heading {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  width: 100%;
+  z-index: 2;
+  text-align: center;
+  pointer-events: none;
+  color: #173b2c;
+  text-shadow: 0 2px 12px rgba(255, 255, 255, 0.5);
+}
+
+.tree-heading h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(18px, 3vw, 28px);
+  letter-spacing: 6px;
+  margin-bottom: 8px;
+}
+
+.tree-heading p {
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.tree-loading {
+  color: #173b2c;
+  font-family: Georgia, serif;
+  white-space: nowrap;
+  font-size: 18px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 14px 22px;
+  border-radius: 8px;
+}
